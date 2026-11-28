@@ -26,7 +26,7 @@ Want to try the game on your computer? Follow these steps.
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://github.com/NLPavani/Snake-Game.git
 ```
 
 **2. Open the project folder**
